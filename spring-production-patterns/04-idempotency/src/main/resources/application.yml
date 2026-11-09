@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: production-idempotency
+server:
+  port: 8104

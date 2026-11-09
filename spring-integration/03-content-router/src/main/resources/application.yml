@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: settlement-content-router
+server:
+  port: 8093

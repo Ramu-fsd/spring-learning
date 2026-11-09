@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: payment-service
+  config:
+    import: "configserver:http://localhost:8989"
+  cloud:
+    config:
+      fail-fast: false
+server:
+  port: 8081

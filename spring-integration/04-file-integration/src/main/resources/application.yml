@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: clearing-file-integration
+server:
+  port: 8094

@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: production-api-errors
+server:
+  port: 8101

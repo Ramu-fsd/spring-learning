@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: payment-load-balancing
+  cloud:
+    discovery:
+      client:
+        simple:
+          instances:
+            ledger-service:
+              - uri: http://localhost:8091
+              - uri: http://localhost:8092
+server:
+  port: 8087

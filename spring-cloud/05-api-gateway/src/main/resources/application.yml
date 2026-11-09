@@ -1,0 +1,23 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: payment-api-gateway
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            - id: payment-service
+              uri: ${PAYMENT_SERVICE_URL:http://localhost:8081}
+              predicates:
+                - Path=/api/payments/**
+            - id: ledger-service
+              uri: ${LEDGER_SERVICE_URL:http://localhost:8090}
+              predicates:
+                - Path=/api/ledger/**
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,gateway

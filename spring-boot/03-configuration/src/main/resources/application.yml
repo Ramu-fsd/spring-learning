@@ -1,0 +1,3 @@
+clearing:
+  endpoint: https://clearing.local.invalid/api
+  timeout: 3s

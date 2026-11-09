@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: payment-transform-filter
+server:
+  port: 8092

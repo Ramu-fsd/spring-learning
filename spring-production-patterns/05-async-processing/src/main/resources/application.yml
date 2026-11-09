@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: production-async-processing
+server:
+  port: 8105

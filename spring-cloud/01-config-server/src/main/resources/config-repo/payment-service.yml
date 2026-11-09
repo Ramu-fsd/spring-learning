@@ -1,0 +1,6 @@
+service:
+  message: "Payment configuration loaded from Config Server"
+payment:
+  settlement:
+    currency: INR
+    cutoff-hour: 17

@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: spring-ai-tool-calling
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4.1-mini
+          temperature: 0.0
+server:
+  port: 8113

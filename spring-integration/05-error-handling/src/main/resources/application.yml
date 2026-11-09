@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: payment-integration-error-handling
+server:
+  port: 8095
